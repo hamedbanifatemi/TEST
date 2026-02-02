@@ -9,9 +9,10 @@ vtp mode off
 spanning-tree mode rapid-pvst
 spanning-tree portfast default
 spanning-tree extend system-id
-vlan 101-104 
 vlan 105
  name class5
+vlan 106
+ name class 6
 interface FastEthernet0/1
  switchport access vlan {{ vlan }}
  switchport mode access
